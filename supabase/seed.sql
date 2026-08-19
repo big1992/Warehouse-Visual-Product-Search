@@ -1,0 +1,3 @@
+-- Phase 1 intentionally does not commit credentials or development users.
+-- Create users through Supabase Auth, then assign roles with trusted SQL:
+-- update public.profiles set role = 'ADMIN' where id = '<auth-user-uuid>';
